@@ -1,8 +1,5 @@
 ## Git manual
 
-<!--
-**mjkoh2005-collab/mjkoh2005-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 ---
 
 1. 우선 git을 회원가입한다.
